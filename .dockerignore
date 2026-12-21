@@ -1,0 +1,11 @@
+.git
+.vs
+.vscode
+.agents
+.codex
+.env
+**/bin
+**/obj
+**/TestResults
+*.user
+*.suo
